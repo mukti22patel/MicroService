@@ -21,3 +21,7 @@ packages/
 
 # Environment files
 .env
+
+.vs/
+bin/
+obj/
